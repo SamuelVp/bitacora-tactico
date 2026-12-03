@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
-<title>Centro de Estudio · 6 materias · Promoción 2027</title>
+<title>Centro de Estudio · 7 materias · Promoción 2027</title>
 
 <meta name="theme-color" content="#1f4f76"/>
 <meta name="format-detection" content="telephone=no"/>
@@ -318,7 +318,7 @@ body:not(.screen-study) .mobile-nav{display:none!important}
 <h2>Materias</h2>
 <p>Entra a Táctico, Guerra Electrónica, MALOMI, MOM, Aspectos Técnicos o Disciplina. Las seis materias incluyen evaluación oral, examen de opción múltiple y biblioteca de audios.</p>
 </div>
-<div class="section-heading"><h3>Mis materias</h3><span id="homeSummary">6 materias disponibles</span></div>
+<div class="section-heading"><h3>Mis materias</h3><span id="homeSummary">7 materias disponibles</span></div>
 <div class="subject-grid">
 <button class="subject-card active-card" id="tacticoSubjectBtn" type="button">
 <div class="card-icon">▣</div>
@@ -356,6 +356,8 @@ body:not(.screen-study) .mobile-nav{display:none!important}
 <p>Ley de Disciplina del Ejército, Fuerza Aérea y Guardia Nacional · banco oral, opción múltiple y 4 audios.</p>
 <div class="card-bottom"><span id="disciplinaHomeCount">40 preguntas · 4 audios</span><span class="badge">Abrir</span></div>
 </button>
+<button class="subject-card active-card" id="cjmSubjectBtn" type="button">
+<div class="card-icon">⚖</div><h4>Código de Justicia Militar</h4><p>Audiolibros de legislación militar · voz Araceli · biblioteca en preparación.</p><div class="card-bottom"><span>Audios en preparación</span><span class="badge">Abrir</span></div></button>
 </div>
 <div class="home-footer">El progreso de las evaluaciones se guarda en este dispositivo.</div>
 </div>
@@ -3625,5 +3627,6 @@ document.querySelectorAll('audio').forEach(function(a){
   else install();
 })();
 </script>
+<script>document.getElementById("cjmSubjectBtn").addEventListener("click",function(){location.href="./codigo-justicia-militar.html";});</script>
 </body>
 </html>
