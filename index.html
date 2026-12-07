@@ -3275,6 +3275,11 @@ document.querySelectorAll('#audioScreen audio').forEach(audio=>{
   audio.addEventListener('play',()=>{
     const card = audio.closest('.audio-card');
     if(activeAudioIndex<0 || activeAudioQueue[activeAudioIndex]!==card){
+      const subject = audioSubjectFromCard(card);
+      const selected = selectedAudioCardsInOrder(subject);
+      activeAudioQueue = selected.includes(card) ? selected : availableAudioCardsForSubject(subject);
+      activeAudioIndex = activeAudioQueue.indexOf(card);
+      audio.playbackRate = getAudioPlaybackRate();
       document.querySelectorAll('#audioScreen .audio-card').forEach(c=>{
         if(c!==card){ try{c.querySelector('audio')?.pause();}catch(e){} }
         c.classList.toggle('now-playing', c===card);
